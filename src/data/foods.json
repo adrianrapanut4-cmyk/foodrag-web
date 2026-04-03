@@ -277,5 +277,165 @@
     "region": "Greece",
     "type": "Main Course",
     "ingredients": ["eggplant", "ground lamb", "tomatoes", "onions", "béchamel sauce", "cinnamon", "nutmeg"]
+  },
+  {
+    "id": "food_35",
+    "name": "Nasi Goreng",
+    "description": "Indonesia's iconic fried rice dish, cooked in a wok with kecap manis (sweet soy sauce), shrimp paste, eggs, and vegetables. Topped with a fried egg, prawn crackers, and pickled cucumber.",
+    "region": "Indonesia",
+    "type": "Main Course",
+    "ingredients": ["rice", "kecap manis", "shrimp paste", "eggs", "green onions", "garlic", "shallots", "chili"]
+  },
+  {
+    "id": "food_36",
+    "name": "Rendang",
+    "description": "A rich and intensely spiced slow-cooked dry curry from Indonesia and Malaysia. Beef is simmered for hours in coconut milk and a paste of lemongrass, galangal, garlic, turmeric, ginger, and chilies.",
+    "region": "Indonesia",
+    "type": "Main Course",
+    "ingredients": ["beef", "coconut milk", "lemongrass", "galangal", "turmeric", "ginger", "chilies", "kaffir lime leaves"]
+  },
+  {
+    "id": "food_37",
+    "name": "Laksa",
+    "description": "A spicy noodle soup popular in Malaysia and Singapore. Rich coconut milk broth infused with lemongrass, dried shrimp, and laksa paste, served with rice noodles, tofu puffs, and shrimp.",
+    "region": "Malaysia",
+    "type": "Soup",
+    "ingredients": ["rice noodles", "coconut milk", "lemongrass", "dried shrimp", "tofu puffs", "shrimp", "bean sprouts", "laksa paste"]
+  },
+  {
+    "id": "food_38",
+    "name": "Chili Crab",
+    "description": "Singapore's most famous dish. Mud crabs stir-fried in a thick, sweet, savory, and spicy tomato-chili sauce. Served with deep-fried mantou buns for dipping into the sauce.",
+    "region": "Singapore",
+    "type": "Main Course",
+    "ingredients": ["mud crab", "tomato sauce", "chili", "egg", "garlic", "ginger", "sugar", "mantou buns"]
+  },
+  {
+    "id": "food_39",
+    "name": "Butter Chicken",
+    "description": "A mild, creamy Indian curry made with tender chicken in a rich tomato-butter-cream sauce (murgh makhani). Aromatic with garam masala, cardamom, and fenugreek leaves. One of the most popular Indian dishes worldwide.",
+    "region": "India",
+    "type": "Main Course",
+    "ingredients": ["chicken", "butter", "cream", "tomatoes", "cardamom", "garam masala", "fenugreek leaves", "ginger", "garlic"]
+  },
+  {
+    "id": "food_40",
+    "name": "Khachapuri",
+    "description": "Georgia's national dish — a cheese-filled bread boat topped with an egg and butter. The dough is leavened and baked until golden; the filling is gooey Sulguni cheese. Eaten by tearing off the bread edges and dipping into the cheese.",
+    "region": "Georgia",
+    "type": "Breakfast",
+    "ingredients": ["bread dough", "Sulguni cheese", "egg", "butter", "milk"]
+  },
+  {
+    "id": "food_41",
+    "name": "Jollof Rice",
+    "description": "West Africa's most beloved dish. Long-grain rice cooked in a rich, flavorful tomato and pepper stew. Bright red-orange in color, smoky from the fire (known as 'party jollof'), served with fried plantain and chicken.",
+    "region": "West Africa",
+    "type": "Main Course",
+    "ingredients": ["long-grain rice", "tomatoes", "red bell peppers", "onions", "chicken stock", "scotch bonnet", "bay leaves", "thyme"]
+  },
+  {
+    "id": "food_42",
+    "name": "Pani Puri",
+    "description": "A popular Indian street food snack. Hollow crispy puri shells filled with tangy tamarind water, spiced chickpeas, potato, and chutney. Each puri is meant to be eaten whole in one bite for the burst of flavors.",
+    "region": "India",
+    "type": "Snack",
+    "ingredients": ["semolina puri", "tamarind water", "chickpeas", "potato", "mint", "cumin", "chili", "chutney"]
+  },
+  {
+    "id": "food_43",
+    "name": "Banh Mi",
+    "description": "A Vietnamese sandwich on a crispy French baguette filled with various meats (pork, chicken, or tofu), pickled daikon and carrot, cucumber, cilantro, jalapeños, and pâté or mayonnaise. A fusion of French colonial and Vietnamese cuisines.",
+    "region": "Vietnam",
+    "type": "Snack",
+    "ingredients": ["baguette", "pork", "pâté", "mayonnaise", "pickled daikon", "pickled carrot", "cucumber", "cilantro", "jalapeño"]
+  },
+  {
+    "id": "food_44",
+    "name": "Churros",
+    "description": "A popular Spanish and Latin American fried dough pastry, ridged and golden on the outside, soft inside. Traditionally served hot with a thick Spanish hot chocolate for dipping. Also popular dusted with cinnamon sugar.",
+    "region": "Spain",
+    "type": "Dessert",
+    "ingredients": ["flour", "water", "salt", "oil", "cinnamon", "sugar", "chocolate sauce"]
+  },
+  {
+    "id": "food_45",
+    "name": "Paella",
+    "description": "A Spanish rice dish originating from Valencia. Traditionally made with saffron-infused rice, chicken, rabbit, and green beans. Modern versions include seafood paella with shrimp, mussels, and clams. Cooked in a wide shallow pan.",
+    "region": "Spain",
+    "type": "Main Course",
+    "ingredients": ["bomba rice", "saffron", "chicken", "seafood", "tomatoes", "paprika", "olive oil", "garlic", "green beans"]
+  },
+  {
+    "id": "food_46",
+    "name": "Peking Duck",
+    "description": "A celebrated Beijing dish with centuries of history. Duck is dried, glazed with maltose syrup, and roasted until the skin is thin, crispy, and lacquered. Served thinly sliced with steamed pancakes, hoisin sauce, cucumber, and green onions.",
+    "region": "China",
+    "type": "Main Course",
+    "ingredients": ["whole duck", "maltose syrup", "hoisin sauce", "steamed pancakes", "cucumber", "green onions", "five spice"]
+  },
+  {
+    "id": "food_47",
+    "name": "Katsu Curry",
+    "description": "A popular Japanese comfort food — breaded and deep-fried pork or chicken cutlet (tonkatsu/katsu) served over steamed rice and drenched in a mild, thick Japanese curry sauce. Beloved by all ages in Japan.",
+    "region": "Japan",
+    "type": "Main Course",
+    "ingredients": ["pork cutlet", "breadcrumbs", "eggs", "flour", "Japanese curry roux", "rice", "onions", "carrots", "potatoes"]
+  },
+  {
+    "id": "food_48",
+    "name": "Tres Leches Cake",
+    "description": "A Latin American sponge cake soaked in three types of milk (evaporated milk, condensed milk, and heavy cream), topped with whipped cream. Incredibly moist, light, and sweet — a celebration dessert across Mexico and Central America.",
+    "region": "Mexico",
+    "type": "Dessert",
+    "ingredients": ["sponge cake", "evaporated milk", "condensed milk", "heavy cream", "eggs", "flour", "sugar", "whipped cream"]
+  },
+  {
+    "id": "food_49",
+    "name": "Shakshuka",
+    "description": "A North African and Middle Eastern dish of eggs poached directly in a spiced tomato and pepper sauce. Served bubbling hot in a cast iron skillet with crusty bread for scooping. Simple, nutritious, and deeply flavorful.",
+    "region": "Middle East",
+    "type": "Breakfast",
+    "ingredients": ["eggs", "tomatoes", "red bell peppers", "onion", "garlic", "cumin", "paprika", "chili", "feta cheese"]
+  },
+  {
+    "id": "food_50",
+    "name": "Kare-Kare",
+    "description": "A rich Filipino oxtail stew cooked in a thick, creamy peanut sauce with banana blossom, eggplant, and long beans. Always served with fermented shrimp paste (bagoong) on the side. A slow-cooked Filipino celebration dish.",
+    "region": "Philippines",
+    "type": "Main Course",
+    "ingredients": ["oxtail", "peanut sauce", "banana blossom", "eggplant", "long beans", "bagoong", "annatto", "garlic"]
+  },
+  {
+    "id": "food_51",
+    "name": "Matcha Ice Cream",
+    "description": "A Japanese dessert made from premium green tea powder (matcha). The bitter, earthy flavour of matcha balances with the sweetness of cream to create an iconic flavour. Popular as soft-serve in Japan and worldwide.",
+    "region": "Japan",
+    "type": "Dessert",
+    "ingredients": ["matcha powder", "heavy cream", "egg yolks", "sugar", "milk"]
+  },
+  {
+    "id": "food_52",
+    "name": "Escargot",
+    "description": "A classic French appetiser of land snails cooked in their shells with garlic herb butter (persillade) — a mixture of butter, garlic, parsley, and shallots. Served hot with crusty French bread to soak up the butter.",
+    "region": "France",
+    "type": "Appetizer",
+    "ingredients": ["land snails", "butter", "garlic", "parsley", "shallots", "white wine", "baguette"]
+  },
+  {
+    "id": "food_53",
+    "name": "Arroz Caldo",
+    "description": "A Filipino rice porridge (congee) made with chicken, ginger, and fish sauce, topped with toasted garlic, green onions, hard-boiled egg, calamansi, and cracked pepper. A warm, comforting dish for rainy days and illness recovery.",
+    "region": "Philippines",
+    "type": "Soup",
+    "ingredients": ["glutinous rice", "chicken", "ginger", "fish sauce", "garlic", "green onions", "egg", "calamansi"]
+  },
+  {
+    "id": "food_54",
+    "name": "Mole Poblano",
+    "description": "Mexico's complex national sauce and dish. A dark, rich sauce made from over 20 ingredients including dried chilies, chocolate, almonds, raisins, tomatoes, and spices, served over turkey or chicken. Takes days to prepare traditionally.",
+    "region": "Mexico",
+    "type": "Main Course",
+    "ingredients": ["dried chilies", "dark chocolate", "almonds", "raisins", "tomatoes", "turkey", "cumin", "cinnamon", "cloves"]
   }
 ]

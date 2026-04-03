@@ -1,16 +1,21 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import index from "@/lib/vector";
 import foods from "@/data/foods.json";
 
-export async function POST() {
+export async function POST(request: NextRequest) {
+  const { force } = await request.json().catch(() => ({ force: false }));
   try {
     // Check if data already exists
     const info = await index.info();
-    if (info.vectorCount > 0) {
+    if (info.vectorCount > 0 && !force) {
       return NextResponse.json({
         message: `Database already seeded with ${info.vectorCount} items.`,
         count: info.vectorCount,
       });
+    }
+    // Force re-seed: delete all existing vectors first
+    if (force && info.vectorCount > 0) {
+      await index.reset();
     }
 
     // Upsert food data into Upstash Vector
