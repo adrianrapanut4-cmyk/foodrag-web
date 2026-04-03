@@ -1,0 +1,281 @@
+[
+  {
+    "id": "food_0",
+    "name": "Chicken Biryani",
+    "description": "A fragrant rice dish made with basmati rice, marinated chicken, saffron, and a blend of aromatic spices including cardamom, cinnamon, and bay leaves. Slow-cooked using the dum method for rich flavor.",
+    "region": "India",
+    "type": "Main Course",
+    "ingredients": ["basmati rice", "chicken", "saffron", "cardamom", "cinnamon", "bay leaves", "yogurt", "onions", "ginger", "garlic"]
+  },
+  {
+    "id": "food_1",
+    "name": "Masala Dosa",
+    "description": "A crispy, thin crepe made from fermented rice and lentil batter, filled with spiced potato filling. Served with coconut chutney and sambar. A popular South Indian breakfast dish.",
+    "region": "India",
+    "type": "Breakfast"
+  },
+  {
+    "id": "food_2",
+    "name": "Chole Bhature",
+    "description": "A classic North Indian dish featuring spicy chickpea curry (chole) served with deep-fried puffed bread (bhature). The chickpeas are cooked with onions, tomatoes, and a blend of spices.",
+    "region": "India",
+    "type": "Main Course",
+    "ingredients": ["chickpeas", "onions", "tomatoes", "ginger", "garlic", "cumin", "coriander", "flour"]
+  },
+  {
+    "id": "food_3",
+    "name": "Gulab Jamun",
+    "description": "Soft, spongy balls made from reduced milk (khoya), soaked in a warm sugar syrup flavored with cardamom and rose water. A beloved Indian dessert served at celebrations.",
+    "region": "India",
+    "type": "Dessert",
+    "ingredients": ["khoya", "sugar", "cardamom", "rose water", "milk powder", "flour"]
+  },
+  {
+    "id": "food_4",
+    "name": "Tandoori Chicken",
+    "description": "Chicken marinated in yogurt and a mixture of tandoori spices including cumin, coriander, turmeric, and chili powder, then roasted in a traditional clay tandoor oven at high heat.",
+    "region": "India",
+    "type": "Main Course",
+    "ingredients": ["chicken", "yogurt", "cumin", "coriander", "turmeric", "chili powder", "lemon juice", "ginger", "garlic"]
+  },
+  {
+    "id": "food_5",
+    "name": "Sushi",
+    "description": "Traditional Japanese dish of vinegared rice combined with fresh seafood, vegetables, and sometimes tropical fruits. Common types include nigiri (hand-pressed), maki (rolled), and sashimi.",
+    "region": "Japan",
+    "type": "Main Course",
+    "ingredients": ["sushi rice", "rice vinegar", "nori", "fish", "wasabi", "soy sauce", "ginger"]
+  },
+  {
+    "id": "food_6",
+    "name": "Ramen",
+    "description": "Japanese noodle soup with wheat noodles in a rich broth. Popular varieties include tonkotsu (pork bone), shoyu (soy sauce), miso, and shio (salt). Topped with chashu pork, soft-boiled egg, and green onions.",
+    "region": "Japan",
+    "type": "Main Course",
+    "ingredients": ["wheat noodles", "pork broth", "chashu pork", "soft-boiled egg", "green onions", "nori", "bamboo shoots"]
+  },
+  {
+    "id": "food_7",
+    "name": "Tempura",
+    "description": "Lightly battered and deep-fried seafood and vegetables. The batter is made with cold water and flour for an extra crispy, delicate coating. Served with tentsuyu dipping sauce.",
+    "region": "Japan",
+    "type": "Appetizer",
+    "ingredients": ["shrimp", "vegetables", "flour", "egg", "cold water", "dipping sauce"]
+  },
+  {
+    "id": "food_8",
+    "name": "Miso Soup",
+    "description": "A traditional Japanese soup made with dashi stock and miso paste. Contains tofu, wakame seaweed, and green onions. Served as a side dish with nearly every Japanese meal.",
+    "region": "Japan",
+    "type": "Soup",
+    "ingredients": ["miso paste", "dashi", "tofu", "wakame", "green onions"]
+  },
+  {
+    "id": "food_9",
+    "name": "Hummus",
+    "description": "A creamy dip made from mashed chickpeas blended with tahini, lemon juice, garlic, and olive oil. A staple of Middle Eastern cuisine, served with pita bread or vegetables.",
+    "region": "Middle East",
+    "type": "Appetizer",
+    "ingredients": ["chickpeas", "tahini", "lemon juice", "garlic", "olive oil", "cumin"]
+  },
+  {
+    "id": "food_10",
+    "name": "Falafel",
+    "description": "Deep-fried balls or patties made from ground chickpeas or fava beans mixed with herbs and spices. Crispy outside, moist inside. Often served in pita with salad and tahini sauce.",
+    "region": "Middle East",
+    "type": "Snack",
+    "ingredients": ["chickpeas", "parsley", "cilantro", "cumin", "garlic", "onion"]
+  },
+  {
+    "id": "food_11",
+    "name": "Shawarma",
+    "description": "Thinly sliced cuts of marinated meat (chicken, lamb, or beef) stacked on a vertical rotisserie and slow-roasted. Served in pita or flatbread with garlic sauce, pickles, and vegetables.",
+    "region": "Middle East",
+    "type": "Main Course",
+    "ingredients": ["meat", "pita bread", "garlic sauce", "pickles", "tomatoes", "onions", "spices"]
+  },
+  {
+    "id": "food_12",
+    "name": "Baklava",
+    "description": "A rich, sweet pastry made of layers of filo dough filled with chopped nuts (pistachios or walnuts), held together with honey or sugar syrup. A classic Middle Eastern dessert.",
+    "region": "Middle East",
+    "type": "Dessert",
+    "ingredients": ["filo dough", "pistachios", "walnuts", "honey", "butter", "sugar syrup"]
+  },
+  {
+    "id": "food_13",
+    "name": "Pad Thai",
+    "description": "Stir-fried rice noodles with eggs, tofu or shrimp, bean sprouts, and peanuts in a tangy tamarind-based sauce. One of Thailand's most famous street food dishes.",
+    "region": "Thailand",
+    "type": "Main Course",
+    "ingredients": ["rice noodles", "eggs", "tofu", "shrimp", "bean sprouts", "peanuts", "tamarind", "fish sauce", "lime"]
+  },
+  {
+    "id": "food_14",
+    "name": "Tom Yum Goong",
+    "description": "A hot and sour Thai soup with shrimp, mushrooms, lemongrass, galangal, kaffir lime leaves, and chili. Known for its bold, aromatic flavors balancing spicy, sour, and savory.",
+    "region": "Thailand",
+    "type": "Soup",
+    "ingredients": ["shrimp", "lemongrass", "galangal", "kaffir lime leaves", "chili", "mushrooms", "fish sauce", "lime juice"]
+  },
+  {
+    "id": "food_15",
+    "name": "Green Curry",
+    "description": "Thai curry made with green curry paste, coconut milk, chicken or vegetables, Thai basil, and bamboo shoots. Creamy, aromatic, and moderately spicy.",
+    "region": "Thailand",
+    "type": "Main Course",
+    "ingredients": ["green curry paste", "coconut milk", "chicken", "Thai basil", "bamboo shoots", "fish sauce", "palm sugar"]
+  },
+  {
+    "id": "food_16",
+    "name": "Mango Sticky Rice",
+    "description": "A beloved Thai dessert of sweet glutinous rice topped with fresh ripe mango slices and drizzled with warm coconut cream. A perfect balance of creamy, sweet, and fruity.",
+    "region": "Thailand",
+    "type": "Dessert",
+    "ingredients": ["glutinous rice", "mango", "coconut milk", "sugar", "salt"]
+  },
+  {
+    "id": "food_17",
+    "name": "Tacos al Pastor",
+    "description": "Mexican tacos filled with spit-grilled pork marinated in a combination of dried chilis, spices, and pineapple. Served on small corn tortillas with onion, cilantro, and salsa.",
+    "region": "Mexico",
+    "type": "Main Course",
+    "ingredients": ["pork", "corn tortillas", "pineapple", "dried chilis", "onion", "cilantro", "salsa"]
+  },
+  {
+    "id": "food_18",
+    "name": "Guacamole",
+    "description": "A fresh Mexican dip made from ripe avocados mashed with lime juice, cilantro, onion, jalapeño, and salt. Best served immediately with tortilla chips or as a taco topping.",
+    "region": "Mexico",
+    "type": "Appetizer",
+    "ingredients": ["avocado", "lime juice", "cilantro", "onion", "jalapeño", "salt", "tomato"]
+  },
+  {
+    "id": "food_19",
+    "name": "Margherita Pizza",
+    "description": "Classic Italian pizza with a thin crust topped with San Marzano tomato sauce, fresh mozzarella cheese, basil leaves, and a drizzle of olive oil. Represents the colors of the Italian flag.",
+    "region": "Italy",
+    "type": "Main Course",
+    "ingredients": ["pizza dough", "San Marzano tomatoes", "mozzarella", "basil", "olive oil"]
+  },
+  {
+    "id": "food_20",
+    "name": "Pasta Carbonara",
+    "description": "A Roman pasta dish made with spaghetti, eggs, Pecorino Romano cheese, guanciale (cured pork cheek), and black pepper. The sauce is creamy from the egg and cheese emulsion, not cream.",
+    "region": "Italy",
+    "type": "Main Course",
+    "ingredients": ["spaghetti", "eggs", "Pecorino Romano", "guanciale", "black pepper"]
+  },
+  {
+    "id": "food_21",
+    "name": "Tiramisu",
+    "description": "Italian layered dessert made with coffee-soaked ladyfingers and a rich mascarpone cream, dusted with cocoa powder. The name means 'pick me up' in Italian.",
+    "region": "Italy",
+    "type": "Dessert",
+    "ingredients": ["ladyfingers", "espresso", "mascarpone", "eggs", "sugar", "cocoa powder"]
+  },
+  {
+    "id": "food_22",
+    "name": "Croissant",
+    "description": "A buttery, flaky French pastry made from laminated yeast-leavened dough. The dough is layered with butter, folded and rolled multiple times to create the signature airy, layered texture.",
+    "region": "France",
+    "type": "Breakfast",
+    "ingredients": ["flour", "butter", "yeast", "milk", "sugar", "salt"]
+  },
+  {
+    "id": "food_23",
+    "name": "Coq au Vin",
+    "description": "A classic French braised chicken dish made with wine, lardons, mushrooms, and garlic. The chicken is slowly cooked in red wine until tender, creating a rich, flavorful sauce.",
+    "region": "France",
+    "type": "Main Course",
+    "ingredients": ["chicken", "red wine", "lardons", "mushrooms", "garlic", "onions", "thyme", "bay leaves"]
+  },
+  {
+    "id": "food_24",
+    "name": "Pho",
+    "description": "Vietnamese soup consisting of rice noodles in a fragrant beef or chicken broth, topped with herbs, bean sprouts, lime, and chili. The broth is simmered for hours with star anise, cinnamon, and cloves.",
+    "region": "Vietnam",
+    "type": "Soup",
+    "ingredients": ["rice noodles", "beef broth", "star anise", "cinnamon", "cloves", "bean sprouts", "basil", "lime", "hoisin sauce"]
+  },
+  {
+    "id": "food_25",
+    "name": "Dim Sum",
+    "description": "A traditional Chinese meal of small dishes served with tea, including dumplings (har gow, siu mai), buns (char siu bao), and rice rolls (cheung fun). A communal dining experience.",
+    "region": "China",
+    "type": "Snack",
+    "ingredients": ["shrimp", "pork", "flour", "bamboo shoots", "soy sauce", "sesame oil"]
+  },
+  {
+    "id": "food_26",
+    "name": "Kung Pao Chicken",
+    "description": "A spicy Sichuan stir-fry dish with diced chicken, peanuts, dried chili peppers, and Sichuan peppercorns. Known for its bold, numbing-spicy flavor profile.",
+    "region": "China",
+    "type": "Main Course",
+    "ingredients": ["chicken", "peanuts", "dried chili peppers", "Sichuan peppercorns", "soy sauce", "vinegar", "sugar", "garlic", "ginger"]
+  },
+  {
+    "id": "food_27",
+    "name": "Bibimbap",
+    "description": "A Korean mixed rice bowl topped with sautéed vegetables, gochujang (chili paste), a fried egg, and sliced meat. Served in a hot stone bowl for a crispy rice bottom.",
+    "region": "South Korea",
+    "type": "Main Course",
+    "ingredients": ["rice", "vegetables", "gochujang", "egg", "beef", "sesame oil", "soy sauce"]
+  },
+  {
+    "id": "food_28",
+    "name": "Kimchi",
+    "description": "Traditional Korean fermented vegetable dish, typically made with napa cabbage and Korean chili flakes (gochugaru). Rich in probiotics and served as a side dish with almost every Korean meal.",
+    "region": "South Korea",
+    "type": "Side Dish",
+    "ingredients": ["napa cabbage", "gochugaru", "garlic", "ginger", "fish sauce", "salt", "sugar"]
+  },
+  {
+    "id": "food_29",
+    "name": "Adobo",
+    "description": "The unofficial national dish of the Philippines, made with chicken or pork braised in vinegar, soy sauce, garlic, bay leaves, and black peppercorns. Savory, tangy, and slightly sweet.",
+    "region": "Philippines",
+    "type": "Main Course",
+    "ingredients": ["chicken", "pork", "vinegar", "soy sauce", "garlic", "bay leaves", "black peppercorns"]
+  },
+  {
+    "id": "food_30",
+    "name": "Sinigang",
+    "description": "A Filipino sour soup made with pork, shrimp, or fish in a tamarind-based broth with vegetables like kangkong, radish, and eggplant. Comforting and tangy.",
+    "region": "Philippines",
+    "type": "Soup",
+    "ingredients": ["pork", "tamarind", "kangkong", "radish", "eggplant", "tomatoes", "onions", "fish sauce"]
+  },
+  {
+    "id": "food_31",
+    "name": "Lechon",
+    "description": "A whole roasted pig, cooked slowly over charcoal for hours until the skin is incredibly crispy and the meat is juicy and tender. The centerpiece of Filipino celebrations and fiestas.",
+    "region": "Philippines",
+    "type": "Main Course",
+    "ingredients": ["whole pig", "lemongrass", "garlic", "onions", "salt", "pepper"]
+  },
+  {
+    "id": "food_32",
+    "name": "Pancit Canton",
+    "description": "Filipino stir-fried egg noodles with vegetables, meat (chicken or pork), and shrimp in a soy sauce-based seasoning. A birthday party staple symbolizing long life.",
+    "region": "Philippines",
+    "type": "Main Course",
+    "ingredients": ["egg noodles", "chicken", "shrimp", "cabbage", "carrots", "soy sauce", "calamansi"]
+  },
+  {
+    "id": "food_33",
+    "name": "Halo-Halo",
+    "description": "A popular Filipino shaved ice dessert with a mix of sweetened fruits, beans, jellies, leche flan, ube ice cream, and evaporated milk. The name means 'mix-mix' in Filipino.",
+    "region": "Philippines",
+    "type": "Dessert",
+    "ingredients": ["shaved ice", "sweetened beans", "nata de coco", "ube ice cream", "leche flan", "evaporated milk", "jackfruit"]
+  },
+  {
+    "id": "food_34",
+    "name": "Moussaka",
+    "description": "A Greek layered casserole with eggplant, spiced ground meat (lamb or beef), and a creamy béchamel sauce on top, baked until golden brown.",
+    "region": "Greece",
+    "type": "Main Course",
+    "ingredients": ["eggplant", "ground lamb", "tomatoes", "onions", "béchamel sauce", "cinnamon", "nutmeg"]
+  }
+]

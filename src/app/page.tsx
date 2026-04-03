@@ -1,65 +1,216 @@
-import Image from "next/image";
+"use client";
+
+import { useState, useRef, useEffect } from "react";
+
+interface Source {
+  name: string;
+  region: string;
+  type: string;
+  score: number;
+}
+
+interface Message {
+  role: "user" | "assistant";
+  content: string;
+  sources?: Source[];
+}
 
 export default function Home() {
+  const [messages, setMessages] = useState<Message[]>([]);
+  const [input, setInput] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [seeding, setSeeding] = useState(false);
+  const [seeded, setSeeded] = useState(false);
+  const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
+
+  const seedDatabase = async () => {
+    setSeeding(true);
+    try {
+      const res = await fetch("/api/seed", { method: "POST" });
+      const data = await res.json();
+      if (res.ok) {
+        setSeeded(true);
+        setMessages([
+          {
+            role: "assistant",
+            content: `${data.message} You can now ask me anything about food from around the world!`,
+          },
+        ]);
+      } else {
+        setMessages([
+          {
+            role: "assistant",
+            content: `Error seeding: ${data.error}. ${data.details || ""}`,
+          },
+        ]);
+      }
+    } catch {
+      setMessages([
+        { role: "assistant", content: "Failed to connect to the server." },
+      ]);
+    }
+    setSeeding(false);
+  };
+
+  const sendMessage = async () => {
+    if (!input.trim() || loading) return;
+
+    const question = input.trim();
+    setInput("");
+    setMessages((prev) => [...prev, { role: "user", content: question }]);
+    setLoading(true);
+
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question }),
+      });
+      const data = await res.json();
+
+      if (res.ok) {
+        setMessages((prev) => [
+          ...prev,
+          { role: "assistant", content: data.answer, sources: data.sources },
+        ]);
+      } else {
+        setMessages((prev) => [
+          ...prev,
+          { role: "assistant", content: `Error: ${data.error}` },
+        ]);
+      }
+    } catch {
+      setMessages((prev) => [
+        ...prev,
+        { role: "assistant", content: "Failed to connect to the server." },
+      ]);
+    }
+    setLoading(false);
+  };
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 to-amber-50 flex flex-col">
+      {/* Header */}
+      <header className="bg-white/80 backdrop-blur-sm border-b border-orange-200 px-6 py-4">
+        <div className="max-w-3xl mx-auto flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl font-bold text-orange-800">
+              🍽️ FoodRAG
+            </h1>
+            <p className="text-sm text-orange-600">
+              AI-powered food knowledge — RAG with Upstash Vector + Groq
+            </p>
+          </div>
+          <div className="text-xs text-gray-500 text-right">
+            <div>Week 2 Project</div>
+            <div>Adrian Kyle T. Rapanut</div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+      </header>
+
+      {/* Chat Area */}
+      <main className="flex-1 max-w-3xl w-full mx-auto flex flex-col p-4 gap-4">
+        {messages.length === 0 && !seeded && (
+          <div className="flex-1 flex flex-col items-center justify-center gap-6 text-center">
+            <div className="text-6xl">🧠</div>
+            <h2 className="text-xl font-semibold text-gray-700">
+              Welcome to FoodRAG
+            </h2>
+            <p className="text-gray-500 max-w-md">
+              This is a Retrieval-Augmented Generation demo. Click the button
+              below to load 35 food items from 12 world cuisines into the vector
+              database, then start asking questions!
+            </p>
+            <button
+              onClick={seedDatabase}
+              disabled={seeding}
+              className="bg-orange-600 hover:bg-orange-700 disabled:bg-orange-300 text-white px-6 py-3 rounded-lg font-medium transition-colors cursor-pointer"
+            >
+              {seeding ? "⏳ Seeding database..." : "🚀 Seed Food Database"}
+            </button>
+          </div>
+        )}
+
+        {messages.length > 0 && (
+          <div className="flex-1 overflow-y-auto space-y-4">
+            {messages.map((msg, i) => (
+              <div
+                key={i}
+                className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"}`}
+              >
+                <div
+                  className={`max-w-[80%] rounded-2xl px-4 py-3 ${
+                    msg.role === "user"
+                      ? "bg-orange-600 text-white"
+                      : "bg-white text-gray-800 border border-orange-100 shadow-sm"
+                  }`}
+                >
+                  <p className="whitespace-pre-wrap">{msg.content}</p>
+                  {msg.sources && msg.sources.length > 0 && (
+                    <div className="mt-3 pt-3 border-t border-orange-100">
+                      <p className="text-xs font-semibold text-orange-600 mb-1">
+                        📚 Sources:
+                      </p>
+                      {msg.sources.map((s, j) => (
+                        <span
+                          key={j}
+                          className="inline-block text-xs bg-orange-50 text-orange-700 rounded-full px-2 py-0.5 mr-1 mb-1"
+                        >
+                          {s.name} ({s.region})
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+            ))}
+            {loading && (
+              <div className="flex justify-start">
+                <div className="bg-white rounded-2xl px-4 py-3 border border-orange-100 shadow-sm">
+                  <div className="flex gap-1">
+                    <span className="w-2 h-2 bg-orange-400 rounded-full animate-bounce" />
+                    <span className="w-2 h-2 bg-orange-400 rounded-full animate-bounce [animation-delay:0.15s]" />
+                    <span className="w-2 h-2 bg-orange-400 rounded-full animate-bounce [animation-delay:0.3s]" />
+                  </div>
+                </div>
+              </div>
+            )}
+            <div ref={messagesEndRef} />
+          </div>
+        )}
+
+        {/* Input */}
+        {(seeded || messages.length > 0) && (
+          <div className="flex gap-2">
+            <input
+              type="text"
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(e) => e.key === "Enter" && sendMessage()}
+              placeholder="Ask about food... e.g. &quot;Which dishes use chickpeas?&quot;"
+              className="flex-1 border border-orange-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-400 bg-white text-gray-800 placeholder:text-gray-400"
+              disabled={loading}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+            <button
+              onClick={sendMessage}
+              disabled={loading || !input.trim()}
+              className="bg-orange-600 hover:bg-orange-700 disabled:bg-orange-300 text-white px-5 py-3 rounded-xl font-medium transition-colors cursor-pointer"
+            >
+              Send
+            </button>
+          </div>
+        )}
       </main>
+
+      {/* Footer */}
+      <footer className="text-center text-xs text-gray-400 py-3 border-t border-orange-100">
+        FoodRAG — Built with Next.js, Upstash Vector, and Groq | AI Builder
+        Internship Week 2
+      </footer>
     </div>
   );
 }
